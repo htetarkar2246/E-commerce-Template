@@ -1,0 +1,29 @@
+.special-offers {
+    background-color: #f8f9fa; /* Light grey background */
+    padding: 50px 0;
+  }
+  
+  .offer-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .offer-discount {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .countdown {
+    margin-top: 20px;
+  }
+  
+  .countdown p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .countdown div {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  

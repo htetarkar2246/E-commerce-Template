@@ -1,0 +1,23 @@
+.scroll-to-top-btn{
+    position: fixed;
+    right: 20px;
+    bottom: 30px;
+    width: 30px;
+    height: 30px;
+    border-radius: 100px;
+    color: var(--primary);
+    background-color: var(--main);
+    border: 2px solid var(--main);
+}
+
+.scroll-to-top-btn:hover{
+    color: var(--secondary);
+    background-color: var(--main);
+    border: 2px solid var(--main);
+}
+
+.scroll-to-top-btn:active{
+    color: var(--primary);
+    background-color: var(--main);
+    border: 2px solid var(--main);
+}

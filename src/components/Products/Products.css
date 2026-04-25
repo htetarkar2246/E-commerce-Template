@@ -1,0 +1,80 @@
+#heading-product {
+    font-size: 2.5em;
+    color: var(--main); /* Adjust the color according to your theme */
+}
+
+#product-card {
+    transition: transform 0.3s; 
+}
+  
+#product-card:hover {
+    transform: translateY(-5px); 
+}
+  
+#product-card button{
+    background-color: var(--main);
+    border-color: var(--main);
+    color: var(--primary);
+}
+
+#product-card button:hover{
+    background-color: var(--primary);
+    border-color: var(--main);
+    color: var(--main);
+}
+
+#product-card button:active{
+    background-color: var(--main);
+    border-color: var(--main);
+    color: var(--primary);
+}
+
+.tag{
+    color: var(--main);
+}
+
+#description{
+    font-size: smaller;
+    font-style: italic;
+    height: 30px;
+}
+
+.pagination{
+    border: double var(--secondary);
+    border-radius: 5px;
+}
+
+.page-link{
+    color: var(--main);
+}
+
+.page-link:focus{
+    outline: none;
+}
+
+.page-link:hover{
+    color: var(--primary);
+    background-color: var(--main);
+    border-color: var(--main);
+}
+
+.active > .page-link,
+.page-link.active {
+    z-index: 3;
+    color: var(--primary);
+    background-color: var(--main);
+    border-color: var(--main);
+}
+
+.page-link:focus {
+    box-shadow: none;
+}
+
+.badge{
+    background-color: var(--main);
+    color: var(--primary);  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+

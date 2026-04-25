@@ -1,0 +1,59 @@
+.product-card {
+    transition: transform 0.3s; 
+}
+  
+.product-card:hover {
+    transform: translateY(-5px); 
+}
+  
+.product-card button{
+    background-color: var(--main);
+    border-color: var(--main);
+    color: var(--primary);
+}
+
+.product-card button:hover{
+    background-color: var(--primary);
+    border-color: var(--main);
+    color: var(--main);
+}
+
+.product-card button:active{
+    background-color: var(--main);
+    border-color: var(--main);
+    color: var(--primary);
+}
+
+.tag{
+    color: var(--main);
+}
+
+#description{
+    font-size: smaller;
+    font-style: italic;
+    height: 30px;
+}
+
+.container{
+    background-color: var(--bgg);
+}
+
+#heading{
+    color: var(--main);
+}
+
+#heading::after {
+    content: ""; 
+    display: block;
+    width: 15%; 
+    background-color: var(--secondary); 
+    margin: 10px 42.5%;
+    height: 5px; 
+    transition: width 0.4s ease-in-out, margin 0.4s ease-in-out;
+    border-radius: 5px;
+}
+
+#heading:hover::after {
+    width: 22%;
+    margin: 10px 39%;
+}

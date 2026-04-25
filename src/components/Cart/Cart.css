@@ -1,0 +1,53 @@
+.btn-purchase{
+    background-color: var(--main);
+    color: var(--primary);
+    border: 1px solid var(--main);
+}
+
+.btn-purchase:hover{
+    background-color: var(--primary);
+    color: var(--main);
+    border: 1px solid var(--main);
+}
+
+.btn-purchase:active{
+    background-color: var(--primary) !important; 
+    color: var(--secondary)!important;
+    border: 1px solid var(--secondary)!important;
+}
+
+.btn-back{
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--secondary);
+}
+
+.btn-back:hover{
+    background-color: var(--primary);
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+}
+
+.btn-back:active{
+    background-color: var(--primary)!important;
+    color: var(--main)!important;
+    border: 1px solid var(--main)!important;
+}
+
+.text-discount{
+    color: var(--main);
+}
+
+.btn-remove{
+    color: var(--secondary);
+}
+
+.btn-remove:hover{
+    color: var(--main);
+}
+
+.cart-item-quantity:focus{
+    outline: none;
+    box-shadow: none;
+    border: 2px solid var(--main);
+}

@@ -1,0 +1,66 @@
+#contact{
+    color: var(--secondary);
+    background-color: var(--bg);
+    padding: 30px;
+}
+
+.contact input,
+.contact textarea{
+    border: 1px solid var(--secondary);
+    background-color: var(--primary);
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    outline: none;
+    box-shadow: 0 0 0 0.10rem var(--main);
+    border: 1px solid var(--main);
+    background-color: var(--primary);
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: var(--secondary); 
+}
+
+.send-btn{
+    background-color: var(--main);
+    color: var(--primary);
+    border: 2px solid var(--main);
+}
+
+.send-btn:hover{
+    background-color:var(--primary);
+    color: var(--main);
+    border: 2px solid var(--main);
+}
+
+.send-btn:active{
+    background-color:var(--primary);
+    color: var(--secondary);
+    border: 2px solid var(--secondary);
+}
+
+.sent-message{
+    font-weight: bold;
+    color: var(--secondary);
+}
+
+.sent-message:hover{
+    font-weight: bold;
+    color: var(--main);
+}
+
+.sent-message:active{
+    font-weight: bold;
+    color: var(--main);
+    letter-spacing: 0.1px;
+}
+
+.info-item{
+    color: var(--secondary);
+}
+
+.info-item:hover{
+    color: var(--main);
+}

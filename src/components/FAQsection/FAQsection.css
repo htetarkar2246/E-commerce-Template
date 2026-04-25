@@ -1,0 +1,22 @@
+#faq{
+    background-color: var(--bg);
+    min-height: 250px;
+    padding: 20px 0;
+}
+
+#faq .accordion{
+    max-height: 200px;
+    overflow-y: scroll; 
+}
+
+#faqlist::-webkit-scrollbar-track{
+    background: var(--secondary); 
+  }
+
+.accordion-item {
+    border: 1px dotted var(--main); 
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+}
